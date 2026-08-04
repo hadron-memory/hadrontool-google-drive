@@ -2,7 +2,7 @@
 
 Google Drive capability tool on the `hadrontool-google-cal` template: stateful,
 internal-only, no event plane. Plan + decisions: hadron-server#749; pattern:
-`hadronmemory.com::dev::capability-tool-pattern`.
+`hrn:node:hadronmemory.com:dev:capability-tool-pattern`.
 
 ## Invariants (do not break)
 
